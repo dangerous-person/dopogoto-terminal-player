@@ -1,7 +1,7 @@
 # Dopo Goto
 
 Terminal-native player.<br>
-15 albums. 30+ hours of music. Live chat.<br>
+16 albums. 30+ hours of music. Live chat.<br>
 All in your command line.
 
 Welcome to A Brand New World!
